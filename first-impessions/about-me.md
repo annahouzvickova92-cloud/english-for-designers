@@ -26,4 +26,14 @@ I'm also a political activist. Fairness, equality and sustainability are importa
 
 I believe good design should be creative, functional and have a personality. I like experimenting, thinking outside the box and adding a little humour to my work.
 
+
+## Find me
+
+If you would like to collaborate, share ideas or just say hello, feel free to contact me.
+
+- **Email:** anna.az@seznam.cz
+- **Instagram:** (https://www.instagram.com/annahouzvickova/)
+- **Phone:** (+420 724 963 004)
+
+
 [Back to the main page](index.md)
