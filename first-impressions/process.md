@@ -58,3 +58,5 @@ I liked how Martin combines branding with digital product design. His work inspi
 https://www.vanidalim.com/
 
 I liked the variety of her projects, especially the combination of branding, graphic design and UX/UI. It showed me how different design disciplines can work together in one portfolio.
+
+[Back to the main page](index.md)
